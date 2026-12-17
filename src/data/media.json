@@ -14,20 +14,6 @@
     "belongsToAchievementId": null
   },
   {
-    "id": "media2",
-    "fileName": "volume-lash.mp4",
-    "fileFormat": "mp4",
-    "fileSize": 1250000,
-    "url": "/assets/media/volume-lash.mp4",
-    "altText": {
-      "al": "Video e procedurës së qerpikëve me volum",
-      "en": "Video showing volume lash procedure"
-    },
-    "type": "video",
-    "belongsToServiceId": "service2",
-    "belongsToAchievementId": null
-  },
-  {
     "id": "services-cover-image-id",
     "fileName": "services_cover.webp",
     "fileFormat": "webp",
@@ -166,5 +152,509 @@
     "type": "image",
     "belongsToServiceId": null,
     "belongsToAchievementId": "achievement1"
+  },
+  {
+    "id": "achievement2-media1",
+    "fileName": "Achievement2-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 139470,
+    "url": "/media/pictures/Achievements/Achievement2-media1.webp",
+    "altText": {
+      "al": "Dy artiste qerpikësh me trofe përpara sfondit të Lash Legacy Conference 2025",
+      "en": "Two lash artists holding trophies in front of the Lash Legacy Conference 2025 backdrop"
+    },
+    "type": "image",
+    "belongsToServiceId": null,
+    "belongsToAchievementId": "achievement2"
+  },
+  {
+    "id": "achievement2-media2",
+    "fileName": "Achievement2-media2.webp",
+    "fileFormat": "webp",
+    "fileSize": 172630,
+    "url": "/media/pictures/Achievements/Achievement2-media2.webp",
+    "altText": {
+      "al": "Dy artiste në skenë me trofetë e ngritur lart",
+      "en": "Two lash artists on stage holding their trophies up"
+    },
+    "type": "image",
+    "belongsToServiceId": null,
+    "belongsToAchievementId": "achievement2"
+  },
+  {
+    "id": "achievement2-media3",
+    "fileName": "Achievement2-media3.webp",
+    "fileFormat": "webp",
+    "fileSize": 254994,
+    "url": "/media/pictures/Achievements/Achievement2-media3.webp",
+    "altText": {
+      "al": "Trofetë prej kristali të fituara në Lash Legacy Conference 2025 mbi tavolinë",
+      "en": "Crystal trophies won at Lash Legacy Conference 2025 on a table"
+    },
+    "type": "image",
+    "belongsToServiceId": null,
+    "belongsToAchievementId": "achievement2"
+  },
+  {
+    "id": "achievement2-media4",
+    "fileName": "Achievement2-media4.webp",
+    "fileFormat": "webp",
+    "fileSize": 122782,
+    "url": "/media/pictures/Achievements/Achievement2-media4.webp",
+    "altText": {
+      "al": "Trofeu i vendit të parë në Lash Legacy Conference 2025",
+      "en": "First place trophy from the Lash Legacy Conference 2025"
+    },
+    "type": "image",
+    "belongsToServiceId": null,
+    "belongsToAchievementId": "achievement2"
+  },
+  {
+    "id": "service1-media1",
+    "fileName": "service1-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 199568,
+    "url": "/media/pictures/Services/service1-media1.webp",
+    "altText": {
+      "al": "Qerpikë klasik, pamje nga afër e syrit me zbukurime perlash",
+      "en": "Classic lashes, close-up of an eye with pearl details"
+    },
+    "type": "image",
+    "belongsToServiceId": "service1",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service1-media2",
+    "fileName": "service1-media2.webp",
+    "fileFormat": "webp",
+    "fileSize": 139300,
+    "url": "/media/pictures/Services/service1-media2.webp",
+    "altText": {
+      "al": "Qerpikë klasik, portret me kurorë trëndafilash",
+      "en": "Classic lashes, portrait with a rose crown"
+    },
+    "type": "image",
+    "belongsToServiceId": "service1",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service1-media3",
+    "fileName": "service1-media3.webp",
+    "fileFormat": "webp",
+    "fileSize": 87344,
+    "url": "/media/pictures/Services/service1-media3.webp",
+    "altText": {
+      "al": "Qerpikë klasik, pamje nga afër e syrit",
+      "en": "Classic lashes, close-up of the eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service1",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service2-media1",
+    "fileName": "service2-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 147618,
+    "url": "/media/pictures/Services/service2-media1.webp",
+    "altText": {
+      "al": "Qerpikë hibrid 2D me efekt Cat Eyes, pamje nga afër e syve",
+      "en": "Hybrid 2D lashes with the Cat Eyes effect, close-up of both eyes"
+    },
+    "type": "image",
+    "belongsToServiceId": "service2",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service2-media2",
+    "fileName": "service2-media2.webp",
+    "fileFormat": "webp",
+    "fileSize": 57492,
+    "url": "/media/pictures/Services/service2-media2.webp",
+    "altText": {
+      "al": "Qerpikë hibrid 2D me efekt Cat Eyes, pamje nga afër e syve të një klienteje tjetër",
+      "en": "Hybrid 2D lashes with the Cat Eyes effect, close-up of another client's eyes"
+    },
+    "type": "image",
+    "belongsToServiceId": "service2",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service3-media1",
+    "fileName": "service3-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 129546,
+    "url": "/media/pictures/Services/service3-media1.webp",
+    "altText": {
+      "al": "Qerpikë hibrid 4D (1:1), pamje nga afër e syrit",
+      "en": "Hybrid 4D lashes (1:1 ratio), close-up of the eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service3",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service4-media1",
+    "fileName": "service4-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 135398,
+    "url": "/media/pictures/Services/service4-media1.webp",
+    "altText": {
+      "al": "Qerpikë volum, portret me lule të kuqe",
+      "en": "Volume lashes, portrait with a red flower"
+    },
+    "type": "image",
+    "belongsToServiceId": "service4",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service4-media2",
+    "fileName": "service4-media2.webp",
+    "fileFormat": "webp",
+    "fileSize": 217454,
+    "url": "/media/pictures/Services/service4-media2.webp",
+    "altText": {
+      "al": "Qerpikë volum, pamje nga afër e syrit",
+      "en": "Volume lashes, close-up of the eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service4",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service4-media3",
+    "fileName": "service4-media3.webp",
+    "fileFormat": "webp",
+    "fileSize": 204674,
+    "url": "/media/pictures/Services/service4-media3.webp",
+    "altText": {
+      "al": "Qerpikë volum, pamje nga afër e syrit dhe vetullës",
+      "en": "Volume lashes, close-up of the eye and brow"
+    },
+    "type": "image",
+    "belongsToServiceId": "service4",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service5-media1",
+    "fileName": "service5-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 133650,
+    "url": "/media/pictures/Services/service5-media1.webp",
+    "altText": {
+      "al": "Qerpikë mega volum, portret frontal",
+      "en": "Mega volume lashes, front-facing portrait"
+    },
+    "type": "image",
+    "belongsToServiceId": "service5",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service5-media2",
+    "fileName": "service5-media2.webp",
+    "fileFormat": "webp",
+    "fileSize": 137128,
+    "url": "/media/pictures/Services/service5-media2.webp",
+    "altText": {
+      "al": "Qerpikë mega volum, pamje nga afër e syrit",
+      "en": "Mega volume lashes, close-up of the eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service5",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service5-media3",
+    "fileName": "service5-media3.webp",
+    "fileFormat": "webp",
+    "fileSize": 141210,
+    "url": "/media/pictures/Services/service5-media3.webp",
+    "altText": {
+      "al": "Qerpikë mega volum, pamje nga afër e syrit të një klienteje tjetër",
+      "en": "Mega volume lashes, close-up of another client's eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service5",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service6-media1",
+    "fileName": "service6-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 143540,
+    "url": "/media/pictures/Services/service6-media1.webp",
+    "altText": {
+      "al": "Kthim i qerpikut natyral dhe lyerje me bojë, pamje nga afër e syrit",
+      "en": "Natural lash lift and tinting, close-up of the eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service6",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service6-media2",
+    "fileName": "service6-media2.webp",
+    "fileFormat": "webp",
+    "fileSize": 116156,
+    "url": "/media/pictures/Services/service6-media2.webp",
+    "altText": {
+      "al": "Kthim i qerpikut natyral dhe lyerje me bojë, pamje nga afër e syrit të një klienteje tjetër",
+      "en": "Natural lash lift and tinting, close-up of another client's eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service6",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service6-media3",
+    "fileName": "service6-media3.webp",
+    "fileFormat": "webp",
+    "fileSize": 195250,
+    "url": "/media/pictures/Services/service6-media3.webp",
+    "altText": {
+      "al": "Kthim i qerpikut natyral dhe lyerje me bojë, pamje nga afër e syve",
+      "en": "Natural lash lift and tinting, close-up of both eyes"
+    },
+    "type": "image",
+    "belongsToServiceId": "service6",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service7-media1",
+    "fileName": "service7-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 42980,
+    "url": "/media/pictures/Services/service7-media1.webp",
+    "altText": {
+      "al": "Laminim vetullash, pamje nga afër e vetullës së laminuar",
+      "en": "Brow lamination, close-up of the laminated brow"
+    },
+    "type": "image",
+    "belongsToServiceId": "service7",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service8-media1",
+    "fileName": "service8-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 78566,
+    "url": "/media/pictures/Services/service8-media1.webp",
+    "altText": {
+      "al": "Kursante duke mbajtur certifikatat e kursit profesional të qerpikëve",
+      "en": "Student holding her professional lash course certificates"
+    },
+    "type": "image",
+    "belongsToServiceId": "service8",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service8-media2",
+    "fileName": "service8-media2.webp",
+    "fileFormat": "webp",
+    "fileSize": 101782,
+    "url": "/media/pictures/Services/service8-media2.webp",
+    "altText": {
+      "al": "Dy kursante me certifikatën e kursit",
+      "en": "Two students with their course certificate"
+    },
+    "type": "image",
+    "belongsToServiceId": "service8",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service8-media3",
+    "fileName": "service8-media3.webp",
+    "fileFormat": "webp",
+    "fileSize": 114426,
+    "url": "/media/pictures/Services/service8-media3.webp",
+    "altText": {
+      "al": "Kursante duke praktikuar vendosjen e qerpikëve te një klientë",
+      "en": "Student practicing lash application on a client"
+    },
+    "type": "image",
+    "belongsToServiceId": "service8",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service8-media4",
+    "fileName": "service8-media4.webp",
+    "fileFormat": "webp",
+    "fileSize": 97870,
+    "url": "/media/pictures/Services/service8-media4.webp",
+    "altText": {
+      "al": "Kursante duke punuar me qerpikë te një klientë gjatë kursit",
+      "en": "Student working on a client's lashes during the course"
+    },
+    "type": "image",
+    "belongsToServiceId": "service8",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service8-media5",
+    "fileName": "service8-media5.webp",
+    "fileFormat": "webp",
+    "fileSize": 105390,
+    "url": "/media/pictures/Services/service8-media5.webp",
+    "altText": {
+      "al": "Kursante duke punuar nën llambën e studios gjatë kursit",
+      "en": "Student working under the studio lamp during the course"
+    },
+    "type": "image",
+    "belongsToServiceId": "service8",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service8-media6",
+    "fileName": "service8-media6.webp",
+    "fileFormat": "webp",
+    "fileSize": 127910,
+    "url": "/media/pictures/Services/service8-media6.webp",
+    "altText": {
+      "al": "Trajnuesja duke udhëzuar një kursante gjatë kursit",
+      "en": "Instructor guiding a student during the course"
+    },
+    "type": "image",
+    "belongsToServiceId": "service8",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service9-media1",
+    "fileName": "service9-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 144554,
+    "url": "/media/pictures/Services/service9-media1.webp",
+    "altText": {
+      "al": "Qerpikë wispy (Kim K), pamje nga afër e syrit",
+      "en": "Wispy lashes (Kim K), close-up of the eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service9",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service10-media1",
+    "fileName": "service10-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 87132,
+    "url": "/media/pictures/Services/service10-media1.webp",
+    "altText": {
+      "al": "Qerpikë wet look, portret me petale trëndafili",
+      "en": "Wet look lashes, portrait with rose petals"
+    },
+    "type": "image",
+    "belongsToServiceId": "service10",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service10-media2",
+    "fileName": "service10-media2.webp",
+    "fileFormat": "webp",
+    "fileSize": 185304,
+    "url": "/media/pictures/Services/service10-media2.webp",
+    "altText": {
+      "al": "Qerpikë wet look, pamje nga afër e syrit",
+      "en": "Wet look lashes, close-up of the eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service10",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service10-media3",
+    "fileName": "service10-media3.webp",
+    "fileFormat": "webp",
+    "fileSize": 112314,
+    "url": "/media/pictures/Services/service10-media3.webp",
+    "altText": {
+      "al": "Qerpikë wet look, pamje nga afër e syrit të një klienteje tjetër",
+      "en": "Wet look lashes, close-up of another client's eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service10",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service11-media1",
+    "fileName": "service11-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 118528,
+    "url": "/media/pictures/Services/service11-media1.webp",
+    "altText": {
+      "al": "Qerpikë me efektin e penelit (eyeliner), pamje nga afër e syrit",
+      "en": "Eyeliner effect lashes, close-up of the eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service11",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service11-media2",
+    "fileName": "service11-media2.webp",
+    "fileFormat": "webp",
+    "fileSize": 122522,
+    "url": "/media/pictures/Services/service11-media2.webp",
+    "altText": {
+      "al": "Qerpikë me efektin e penelit (eyeliner), pamje nga afër e të dy syve",
+      "en": "Eyeliner effect lashes, close-up of both eyes"
+    },
+    "type": "image",
+    "belongsToServiceId": "service11",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service12-media1",
+    "fileName": "service12-media1.webp",
+    "fileFormat": "webp",
+    "fileSize": 122686,
+    "url": "/media/pictures/Services/service12-media1.webp",
+    "altText": {
+      "al": "Qerpikë M & L, portret me buzëkuq të kuq",
+      "en": "M & L lashes, portrait with red lipstick"
+    },
+    "type": "image",
+    "belongsToServiceId": "service12",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service12-media2",
+    "fileName": "service12-media2.webp",
+    "fileFormat": "webp",
+    "fileSize": 84994,
+    "url": "/media/pictures/Services/service12-media2.webp",
+    "altText": {
+      "al": "Qerpikë M & L, pamje nga afër me buzëkuq të kuq",
+      "en": "M & L lashes, close-up with red lipstick"
+    },
+    "type": "image",
+    "belongsToServiceId": "service12",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service12-media3",
+    "fileName": "service12-media3.webp",
+    "fileFormat": "webp",
+    "fileSize": 82820,
+    "url": "/media/pictures/Services/service12-media3.webp",
+    "altText": {
+      "al": "Qerpikë M & L, portret në sfond blu",
+      "en": "M & L lashes, portrait on a blue background"
+    },
+    "type": "image",
+    "belongsToServiceId": "service12",
+    "belongsToAchievementId": null
+  },
+  {
+    "id": "service12-media4",
+    "fileName": "service12-media4.webp",
+    "fileFormat": "webp",
+    "fileSize": 115518,
+    "url": "/media/pictures/Services/service12-media4.webp",
+    "altText": {
+      "al": "Qerpikë M & L, pamje nga afër e syrit",
+      "en": "M & L lashes, close-up of the eye"
+    },
+    "type": "image",
+    "belongsToServiceId": "service12",
+    "belongsToAchievementId": null
   }
 ]

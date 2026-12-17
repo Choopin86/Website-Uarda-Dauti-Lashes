@@ -28,20 +28,20 @@
 }
 
 .featured-figure img {
+  display: block;
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   border-radius: var(--radius-card);
 }
 
-/* Offset frame around the photo */
+/* Frame that sits evenly around the photo, 12px outside its edge */
 .featured-figure::after {
   content: "";
   position: absolute;
-  inset: 0;
-  transform: translate(14px, -14px);
+  inset: -12px;
   border: 1px solid var(--accent);
-  border-radius: var(--radius-card);
+  border-radius: calc(var(--radius-card) + 12px);
   pointer-events: none;
 }
 

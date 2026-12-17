@@ -14,7 +14,7 @@
       "en": "1:1 technique that highlights the natural beauty of the eyes with a soft, elegant, and everyday look."
     },
     "price": "3.000 lekë / 35€",
-    "mediaRefs": ["media1", "media2"],
+    "mediaRefs": ["service1-media3", "service1-media1", "service1-media2"],
     "duration": "60 min",
     "category": {
       "al": "Klasik",
@@ -50,7 +50,7 @@
       "en": "A combination of classic and volume at the outer corners for a sensual and attractive “cat eye” effect."
     },
     "price": "3.500 lekë / 40€",
-    "mediaRefs": ["media3", "media4"],
+    "mediaRefs": ["service2-media1", "service2-media2"],
     "duration": "60 min",
     "category": {
       "al": "Hibrid",
@@ -86,7 +86,7 @@
       "en": "The perfect balance between natural and volume for a full, elegant, and defined look."
     },
     "price": "4.000 lekë / 45€",
-    "mediaRefs": ["media5", "media6"],
+    "mediaRefs": ["service3-media1"],
     "duration": "90 min",
     "category": {
       "al": "Hibrid",
@@ -122,7 +122,7 @@
       "en": "Dense yet soft lashes that create a glamorous and sophisticated look without weighing down the eyes."
     },
     "price": "5.000 lekë / 55€",
-    "mediaRefs": ["media7", "media8"],
+    "mediaRefs": ["service4-media1", "service4-media2", "service4-media3"],
     "duration": "60-120 min",
     "category": {
       "al": "Volum",
@@ -158,7 +158,7 @@
       "en": "Maximum volume and dramatic effect for an intense, “wow” look."
     },
     "price": "6.000 lekë / 65€",
-    "mediaRefs": ["media9", "media10"],
+    "mediaRefs": ["service5-media2", "service5-media1", "service5-media3"],
     "duration": "60-120 min",
     "category": {
       "al": "Volum",
@@ -194,7 +194,7 @@
       "en": "Lash lifting and tinting for curled, darker, and naturally beautiful lashes without mascara."
     },
     "price": "2.500 lekë / 30€",
-    "mediaRefs": ["media11", "media12"],
+    "mediaRefs": ["service6-media1", "service6-media2", "service6-media3"],
     "duration": "45 min",
     "category": {
       "al": "Natyral",
@@ -230,7 +230,7 @@
       "en": "Professional brow styling for full, groomed, and perfect-looking brows that last for weeks."
     },
     "price": "2.500 lekë / 30€",
-    "mediaRefs": ["media13", "media14"],
+    "mediaRefs": ["service7-media1"],
     "duration": "50 min",
     "category": {
       "al": "Vetulla",
@@ -266,7 +266,14 @@
       "en": "Professional lash course from beginner to advanced. Hands-on training with real models, professional “Rose Lashes AL” products, and certification to help you build your beauty career."
     },
     "price": "60.000 lekë / 620€",
-    "mediaRefs": ["media15", "media16"],
+    "mediaRefs": [
+      "service8-media1",
+      "service8-media2",
+      "service8-media3",
+      "service8-media4",
+      "service8-media5",
+      "service8-media6"
+    ],
     "duration": "5 ditë",
     "category": {
       "al": "Kurs",
@@ -302,7 +309,7 @@
       "en": "Light lashes with mixed lengths that create a natural and elegant look with a soft wet look effect."
     },
     "price": "6.000 lekë / 65€",
-    "mediaRefs": [],
+    "mediaRefs": ["service9-media1"],
     "duration": "120 min",
     "category": {
       "al": "Trendy",
@@ -338,7 +345,7 @@
       "en": "Lashes with tightly grouped fans and a wet effect, perfect for a modern, summery look."
     },
     "price": "6.000 lekë / 65€",
-    "mediaRefs": [],
+    "mediaRefs": ["service10-media3", "service10-media1", "service10-media2"],
     "duration": "120 min",
     "category": {
       "al": "Trendy",
@@ -374,7 +381,7 @@
       "en": "Lashes that mimic eyeliner, enhancing the eyes without the need for daily makeup."
     },
     "price": "12.000 lekë / 125€",
-    "mediaRefs": [],
+    "mediaRefs": ["service11-media1", "service11-media2"],
     "duration": "3-4 orë",
     "category": {
       "al": "Trendy",
@@ -410,7 +417,12 @@
       "en": "Lashes that provide a lifting and “cat eye” effect, making the eyes appear more open and lifted."
     },
     "price": "6.000 lekë / 65€",
-    "mediaRefs": [],
+    "mediaRefs": [
+      "service12-media1",
+      "service12-media2",
+      "service12-media3",
+      "service12-media4"
+    ],
     "duration": "60-120 min",
     "category": {
       "al": "Trendy",

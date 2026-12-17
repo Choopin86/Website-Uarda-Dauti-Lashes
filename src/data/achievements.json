@@ -56,7 +56,12 @@
         "3rd Place - Brush Effect"
       ]
     },
-    "mediaRefs": ["media1", "media2"],
+    "mediaRefs": [
+      "achievement2-media1",
+      "achievement2-media2",
+      "achievement2-media3",
+      "achievement2-media4"
+    ],
     "visibility": true,
     "order": 2
   },
